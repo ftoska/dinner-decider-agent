@@ -1,0 +1,5 @@
+{
+  "name": "Dinner Decider Agent",
+  "description": "An interactive agent to help a group of people decide what to have for dinner. It facilitates conversation, suggests recipes, and generates a shopping list upon agreement.",
+  "requestFramePermissions": []
+}
